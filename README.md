@@ -5,7 +5,7 @@
 > the FM-1's ROM bootloader, back up the flash, and install a recovery bootloader so the stock
 > firmware can be flashed again.
 
-🇷🇴 [Versiunea în română](README.ro.md) · 📖 **[Step-by-step tutorial](TUTORIAL.md)**
+📖 **[Step-by-step tutorial](TUTORIAL.md)**
 
 <p align="center">
   <b>Dead FM-1</b> → ESP32-S3 sends the <code>USB_KEY</code> → ROM bootloader answers → backup → recovery bootloader → <b>"FM-1 Update"</b> → stock firmware → <b>alive</b> ✅
@@ -103,7 +103,6 @@ olimex-firmware/    PlatformIO project (ESP32-S3, Arduino-ESP32 via pioarduino)
   tools/fm1ctl.py   serial helper: drives the board and saves a *verified* backup
 logs/               console output of the real recovery sessions
 TUTORIAL.md         step-by-step guide
-README.ro.md        original story and notes, in Romanian
 ```
 
 ## Build notes
