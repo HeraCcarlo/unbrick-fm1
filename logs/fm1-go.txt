@@ -1,0 +1,57 @@
+>>> sent 'g'
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[    1507] FM-1 recovery for Olimex ESP32-S3, olimex-0.1-readonly (READ-ONLY).
+[    1507] Commands: p pin check | g go | b backup | x leave download mode | r restart board | q cancel
+[    1510] Make sure the FM-1 is OFF, the cable is in the OTG port, then it will ask you to switch it ON.
+[    1512] Sending the key for up to 60 s...
+[    1512] Sending the key; switch the unit ON.
+[    1617] key: 201 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    2717] key: 2424 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    3817] key: 4648 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    4917] key: 6871 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    6017] key: 9095 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    7117] key: 11318 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    8217] key: 13542 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    9317] key: 15765 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   10417] key: 17989 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   11517] key: 20212 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   12617] key: 22436 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   13717] key: 24659 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   14452] ACK after 26142 packets (0 false ACK)
+[   14452] The unit answered the key (ACK). Calibrating...
+[   20453] 6000 ms of pulses, D+ still high, now 1
+[   20484] PHY: rtc usb_conf 00180000 wrap 001D5000 usj 00000100 gintsts 04000021
+[   20484]     0 ms port conn1 ena0 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   20487]     0 ms no channel active
+[   20487] IDF: E (20452) fm1: log capture works
+[   20737]   254 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   20767]   284 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   20797]   314 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   20827]   344 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   20868] USB device 4C4A:8057
+[   20868] INQUIRY: WL82 UBOOT1.00
+[   20869] USB: cmd FC40 data IN stalled
+[   20869] USB: cleared halt on EP 81
+[   20869] USB: refused: cmd FC40 refused (status 1)
+[   20872] USB: cmd FC0A data IN stalled
+[   20872] USB: cleared halt on EP 81
+[   20872] USB: refused: cmd FC0A refused (status 1)
+[   20874] Uploading the M-Flasher loader to 0x01C20000
+[   21000] Loader M-Flasher 1.3 at 01C20000, 96 MHz
+[   21000] Chip key 980F, flash ID B36014
+[   21000] Unit: FM-1 (flash ID, no SMK-37 data)
+[   21000] CONNECTED. Unit: FM-1. Next: b (backup, read-only).
+[   34904] Chip CRC32 of the whole flash: 8861C5DC
+[   36173] Pass 1: read 1 MiB in 1269 ms, CRC32 8861C5DC
+[backup begin: size 1048576, chip crc 8861c5dc, flash id b36014, key 980f]
+[backup 12%]
+[backup 24%]
+[backup 37%]
+[backup 49%]
+[backup 62%]
+[backup 74%]
+[backup 87%]
+[backup 99%]
+[   68595] Backup streamed; pass 2 CRC32 8861C5DC matches the chip.
+[backup check: lines ok 1024, bad 0, all present True, crc 8861c5dc vs chip 8861c5dc] -> VALID
+[saved backups/backup-20261204-115023.bin]
+exit=0

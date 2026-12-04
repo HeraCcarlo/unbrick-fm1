@@ -1,0 +1,8 @@
+# Full flash dumps contain device-unique data (key_mac at 0xFF000+) and the vendor's firmware.
+# NEVER publish them. Keep them offline.
+backups/
+*.bin
+.venv/
+.pio/
+__pycache__/
+.DS_Store

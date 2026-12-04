@@ -1,0 +1,69 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[    1507] FM-1 recovery for Olimex ESP32-S3, olimex-0.2-guarded-write (write needs: g, b, then w and WRITE).
+[    1507] Commands: p pin check | g go | b backup | w rescue install | x leave download mode | r restart board | q cancel
+>>> sent 'g'
+[    2959] Make sure the FM-1 is OFF, the cable is in the OTG port, then it will ask you to switch it ON.
+[    2960] Sending the key for up to 60 s...
+[    2962] Sending the key; switch the unit ON.
+[    3067] key: 201 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    4167] key: 2424 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    5267] key: 4648 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    6214] ACK after 6558 packets (0 false ACK)
+[    6214] The unit answered the key (ACK). Calibrating...
+[   12215] 6000 ms of pulses, D+ still high, now 1
+[   12246] PHY: rtc usb_conf 00180000 wrap 001D5000 usj 00000100 gintsts 04000021
+[   12246]     0 ms port conn1 ena0 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   12249]     0 ms no channel active
+[   12249] IDF: E (12213) fm1: log capture works
+[   12499]   254 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   12529]   284 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   12560]   314 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   12589]   344 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   12630] USB device 4C4A:8057
+[   12630] INQUIRY: WL82 UBOOT1.00
+[   12631] USB: cmd FC40 data IN stalled
+[   12631] USB: cleared halt on EP 81
+[   12631] USB: refused: cmd FC40 refused (status 1)
+[   12634] USB: cmd FC0A data IN stalled
+[   12634] USB: cleared halt on EP 81
+[   12634] USB: refused: cmd FC0A refused (status 1)
+[   12636] Uploading the M-Flasher loader to 0x01C20000
+[   12762] Loader M-Flasher 1.3 at 01C20000, 96 MHz
+[   12762] Chip key 980F, flash ID B36014
+[   12762] Unit: FM-1 (flash ID, no SMK-37 data)
+[   12762] CONNECTED. Unit: FM-1. Next: b (backup, read-only).
+>>> sent 'b'
+[   13276] Chip CRC32 of the whole flash: 8861C5DC
+[   14545] Pass 1: read 1 MiB in 1269 ms, CRC32 8861C5DC
+[backup begin: size 1048576, chip crc 8861c5dc, flash id b36014, key 980f]
+[backup 12%]
+[backup 24%]
+[backup 37%]
+[backup 49%]
+[backup 62%]
+[backup 74%]
+[backup 87%]
+[backup 99%]
+[backup check: lines ok 1024, bad 0, all present True, crc 8861c5dc vs chip 8861c5dc] -> VALID
+[saved backups/backup-20261204-115359.bin]
+[   46965] Backup streamed; pass 2 CRC32 8861C5DC matches the chip.
+>>> sent 'w'
+[   47690] progress 16/255
+[   47785] progress 32/255
+[   47879] progress 48/255
+[   47973] progress 64/255
+[   48067] progress 80/255
+[   48161] progress 96/255
+[   48255] progress 112/255
+[   48349] progress 128/255
+[   48444] progress 144/255
+[   48545] progress 160/255
+[   48648] progress 176/255
+[   48750] progress 192/255
+[   48853] progress 208/255
+[   48955] progress 224/255
+[   49053] progress 240/255
+[   49147] PLAN: 4 sectors to write, 163 to erase, in 4 runs.
+[   49147] This puts m-bootloader into 0x0000-0x3FFF and erases 0x4000-0xFEFFF. 0xFF000 and up is not touched.
+[   49150] Backup CRC32 8861C5DC is what is on the unit now.
+[   49150] To WRITE, type the word WRITE and ENTER within 120 s. Anything else cancels. Do not touch the cables.
+[  169157] Not confirmed: nothing was written.

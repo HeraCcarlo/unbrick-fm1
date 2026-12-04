@@ -1,0 +1,106 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[    1507] FM-1 recovery for Olimex ESP32-S3, olimex-0.3-guarded-write (write needs: g, b, then w and WRITE).
+[    1507] Commands: p pin check | g go | b backup | w rescue install | x leave download mode | r restart board | q cancel
+>>> sent 'g'
+[    2949] Make sure the FM-1 is OFF, the cable is in the OTG port, then it will ask you to switch it ON.
+[    2950] Sending the key for up to 60 s...
+[    2952] Sending the key; switch the unit ON.
+[    3057] key: 201 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    4157] key: 2424 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    5257] key: 4648 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    6357] key: 6871 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    7457] key: 9095 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    8557] key: 11318 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[    9657] key: 13542 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   10757] key: 15765 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   11857] key: 17989 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   12957] key: 20212 packets, 0 false ACK, line alive  (switch the FM-1 ON now; q cancels)
+[   13573] ACK after 21454 packets (0 false ACK)
+[   13573] The unit answered the key (ACK). Calibrating...
+[   19574] 6000 ms of pulses, D+ still high, now 1
+[   19605] PHY: rtc usb_conf 00180000 wrap 001D5000 usj 00000100 gintsts 04000021
+[   19605]     0 ms port conn1 ena0 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   19608]     0 ms no channel active
+[   19608] IDF: E (19573) fm1: log capture works
+[   19857]   253 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   19887]   283 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   19918]   313 ms port conn1 ena0 pwr1 line D+0 D-0 spd1 | pads D+0 D-0
+[   19947]   343 ms port conn1 ena1 pwr1 line D+1 D-0 spd1 | pads D+1 D-0
+[   19988] USB device 4C4A:8057
+[   19988] INQUIRY: WL82 UBOOT1.00
+[   19989] USB: cmd FC40 data IN stalled
+[   19989] USB: cleared halt on EP 81
+[   19989] USB: refused: cmd FC40 refused (status 1)
+[   19992] USB: cmd FC0A data IN stalled
+[   19992] USB: cleared halt on EP 81
+[   19992] USB: refused: cmd FC0A refused (status 1)
+[   19994] Uploading the M-Flasher loader to 0x01C20000
+[   20120] Loader M-Flasher 1.3 at 01C20000, 96 MHz
+[   20120] Chip key 980F, flash ID B36014
+[   20120] Unit: FM-1 (flash ID, no SMK-37 data)
+[   20120] CONNECTED. Unit: FM-1. Next: b (backup, read-only).
+>>> sent 'b'
+[   20564] Chip CRC32 of the whole flash: 8861C5DC
+[   21833] Pass 1: read 1 MiB in 1269 ms, CRC32 8861C5DC
+[backup begin: size 1048576, chip crc 8861c5dc, flash id b36014, key 980f]
+[backup 12%]
+[backup 24%]
+[backup 37%]
+[backup 49%]
+[backup 62%]
+[backup 74%]
+[backup 87%]
+[backup 99%]
+[backup check: lines ok 1024, bad 0, all present True, crc 8861c5dc vs chip 8861c5dc] -> VALID
+[saved backups/backup-20261204-115807.bin]
+[   54253] Backup streamed; pass 2 CRC32 8861C5DC matches the chip.
+>>> sent 'w'
+[   54979] progress 16/255
+[   55073] progress 32/255
+[   55167] progress 48/255
+[   55262] progress 64/255
+[   55356] progress 80/255
+[   55450] progress 96/255
+[   55544] progress 112/255
+[   55638] progress 128/255
+[   55732] progress 144/255
+[   55833] progress 160/255
+[   55936] progress 176/255
+[   56039] progress 192/255
+[   56141] progress 208/255
+[   56244] progress 224/255
+[   56341] progress 240/255
+[   56435] PLAN: 4 sectors to write, 163 to erase, in 4 runs.
+[   56435] This puts m-bootloader into 0x0000-0x3FFF and erases 0x4000-0xFEFFF. 0xFF000 and up is not touched.
+[   56438] Backup CRC32 8861C5DC is what is on the unit now.
+[   56438] To WRITE, type the word WRITE and ENTER within 300 s. Anything else cancels. Do not touch the cables.
+[  137732] Writing...
+[  137734] progress 0/167
+[  137734] 0x00000-0x92FFF: 147 sectors
+[  138391] progress 147/167
+[  138391] 0xE0000-0xE1FFF: 2 sectors
+[  138424] progress 149/167
+[  138424] 0xE4000-0xF1FFF: 14 sectors
+[  138651] progress 163/167
+[  138651] 0xFA000-0xFDFFF: 4 sectors
+[  138717] progress 167/167
+[  139208] Verified: 0x00000-0xFEFFF as the image, 0xFF000- unchanged
+[  139208] DONE. The unit now has the recovery bootloader. Send x to restart it; it should appear as FM-1 Update.
+[  147882] USB: FAILED: cmd FB08: reading data (1)
+[  147882] Unit restarted into its application.
+Traceback (most recent call last):
+  File "~/fm1-olimex/.venv/lib/python3.12/site-packages/serial/serialposix.py", line 575, in read
+    buf = os.read(self.fd, size - len(read))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 6] Device not configured
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+  File "~/fm1-olimex/tools/fm1ctl.py", line 131, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/fm1-olimex/tools/fm1ctl.py", line 73, in main
+    data = s.read(4096)
+           ^^^^^^^^^^^^
+  File "~/fm1-olimex/.venv/lib/python3.12/site-packages/serial/serialposix.py", line 581, in read
+    raise SerialException('read failed: {}'.format(e))
+serial.serialutil.SerialException: read failed: [Errno 6] Device not configured
+exit=1
